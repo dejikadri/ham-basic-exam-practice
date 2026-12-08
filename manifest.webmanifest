@@ -1,0 +1,13 @@
+{
+  "name": "Ham Radio Basic Exam Practice",
+  "short_name": "Ham Basic",
+  "description": "Practice for the Canadian Amateur Radio Basic Qualification exam.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1f5fbf",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
